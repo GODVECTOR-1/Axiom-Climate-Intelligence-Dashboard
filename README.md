@@ -113,23 +113,3 @@ When the `AxiomInsights` component mounts and climate metrics are available, it 
 | Deployment | Vercel-ready |
 
 ---
-
-## Getting Started
-
-```bash
-# Install dependencies
-pnpm install
-
-# Set environment variables (copy and fill in)
-cp .env.example .env.local
-
-# Required in .env.local:
-#   NEXT_PUBLIC_SUPABASE_URL=<your-supabase-url>
-#   NEXT_PUBLIC_SUPABASE_ANON_KEY=<your-supabase-anon-key>
-#   GEMINI_API_KEY=<your-gemini-api-key>  (optional)
-
-# Run development server
-pnpm dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) to view the dashboard.
