@@ -113,7 +113,7 @@ function Sparkline({ data, color, id }: { data: number[]; color: string; id: str
 }
 
 /** Maps a live metric row onto the KPI display values, keyed by card label. */
-function liveValueFor(label: string, m: ClimateMetric | null): string | undefined {
+export function liveValueFor(label: string, m: ClimateMetric | null): string | undefined {
   if (!m) return undefined
   switch (label) {
     case 'CO₂ Emissions':

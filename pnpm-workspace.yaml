@@ -1,4 +1,12 @@
+packages:
+  - '.'
+
 allowBuilds:
-  '@google/genai': set this to true or false
-  protobufjs: set this to true or false
-  sharp: set this to true or false
+  '@google/genai': false
+  protobufjs: false
+  sharp: false
+
+onlyBuiltDependencies:
+  - '@google/genai'
+  - protobufjs
+  - sharp

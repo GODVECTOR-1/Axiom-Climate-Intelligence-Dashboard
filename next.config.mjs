@@ -52,6 +52,8 @@ const nextConfig = {
   experimental: {
     optimizePackageImports: ['lucide-react', 'chart.js'],
   },
+  // Next.js 16 uses Turbopack by default.
+  turbopack: {},
 }
 
 export default nextConfig
